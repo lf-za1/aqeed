@@ -71,19 +71,19 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
 
     <section class="console-card" aria-labelledby="console-title">
       <div class="card-head">
-        <div><p class="card-kicker">CONFIGURAZIONE CONSOLE</p><h2 id="console-title">Host PS4</h2></div>
+        <div><p class="card-kicker">تعديل الجهاز</p><h2 id="console-title">Host PS4</h2></div>
         <span class="card-step"><b>01</b> / 02</span>
       </div>
       <div class="status-grid" aria-live="polite">
-        <div class="status-cell"><span class="lbl">Firmware rilevato</span><span class="val" id="v-fw">Rilevamento…</span></div>
-        <div class="status-cell"><span class="lbl">Compatibilità host</span><span class="val" id="v-sup">—</span></div>
-        <div class="status-cell"><span class="lbl">Stato loader</span><span class="val" id="v-st">Controllo firmware…</span></div>
+        <div class="status-cell"><span class="lbl">اصدار الجهاز</span><span class="val" id="v-fw">Rilevamento…</span></div>
+        <div class="status-cell"><span class="lbl">توافق المضيف</span><span class="val" id="v-sup">—</span></div>
+        <div class="status-cell"><span class="lbl">حالة المُحمِّل</span><span class="val" id="v-st">Controllo firmware…</span></div>
         <div class="status-cell"><span class="lbl">Cache offline</span><span class="val" id="v-cache">—</span></div>
       </div>
 
       <div class="firmware-row">
         <div class="firmware-select-wrap">
-          <label class="field-label" for="fw-select">SELEZIONA FIRMWARE</label>
+          <label class="field-label" for="fw-select">اختر اصدارك</label>
           <select id="fw-select" name="firmware" aria-describedby="selection-note">
             <option value="" selected disabled>اختر اصدارك</option>
             <option value="10.01">10.01</option><option value="11.00">11.00</option>
@@ -260,7 +260,7 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
             hint.textContent = "La selezione coincide con il firmware rilevato.";
             hint.className = "selection-note ok";
         } else {
-            hint.textContent = "Il loader verifica nuovamente la versione installata prima dell’avvio.";
+            hint.textContent = "يتحقق المُحمِّل من الإصدار المُثبَّت مجددًا قبل بدء التشغيل.";
             hint.className = "selection-note dim";
         }
         var buttons = $("btn-container").querySelectorAll("button");
