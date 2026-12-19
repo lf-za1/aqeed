@@ -4,27 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="theme-color" content="#0a0d0b" />
-  <title>B33 GOLDHEN | Loader</title>
-  <script>
-  (function () {
-    var host = String(location.hostname || "").toLowerCase();
-    var official = host === "b33goldhen.github.io"
-      && location.pathname.indexOf("/b33goldhen/") === 0;
-    var githubPages = host === "github.io" || host.slice(-10) === ".github.io";
-    if (githubPages && !official) {
-      window.__B33_BLOCKED_COPY__ = true;
-      location.replace("https://b33goldhen.github.io/b33goldhen/");
-      return;
-    }
-    if (!official) return;
-    window.goatcounter = { path: function (path) { return location.host + path; } };
-    var script = document.createElement("script");
-    script.setAttribute("data-goatcounter", "https://b33goldhen.goatcounter.com/count");
-    script.async = true;
-    script.src = "https://gc.zgo.at/count.js";
-    document.head.appendChild(script);
-  })();
-  </script>
+  <title>AQEED GOLDHEN | Loader</title>
   <style>
     :root{color-scheme:dark;--bg:#0a0d0b;--panel:#111613;--line:#273128;--text:#eff4ed;--muted:#889288;--lime:#c8f079;--gold:#e4c96f;--mono:"Courier New",Courier,monospace;--sans:"Segoe UI",Arial,sans-serif}
     *{box-sizing:border-box}html,body{min-height:100%;margin:0;background:var(--bg);color:var(--text);font:14px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
