@@ -5,26 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0910">
 <title>AQEED | مضيف PS4</title>
-<script>
-(function () {
-  var host = String(location.hostname || "").toLowerCase();
-  var official = host === "lf-za1.github.io"
-    && location.pathname.indexOf("/aqeed/1404/") === 0;
-  var githubPages = host === "github.io" || host.slice(-10) === ".github.io";
-  if (githubPages && !official) {
-    window.__B33_BLOCKED_COPY__ = true;
-    location.replace("https://lf-za1.github.io/aqeed/1404/");
-    return;
-  }
-  if (!official) return;
-  window.goatcounter = { path: function (path) { return location.host + path; } };
-  var script = document.createElement("script");
-  script.setAttribute("data-goatcounter=", "https://lf-za1.goatcounter.com/count");
-  script.async = true;
-  script.src = "https://gc.zgo.at/count.js";
-  document.head.appendChild(script);
-})();
-</script>
 <style>
 :root{color-scheme:dark;--bg:#0b0910;--panel:#15101a;--panel2:#1c1524;--line:#362a40;--text:#eee6f8;--muted:#a08daa;--soft:#7c6d87;--accent:#c8a0ff;--secondary:#9b78c7;--mono:"Courier New",Courier,monospace;--sans:"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}html,body{min-height:100%;margin:0;background:var(--bg);color:var(--text);font:14px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
