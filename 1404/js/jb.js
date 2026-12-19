@@ -134,7 +134,7 @@ function finishUI(ok) {
         "Avvio interrotto prima del caricamento di GoldHEN: un controllo della catena non è riuscito. Consulta il log tecnico per il dettaglio.";
     } else if (msg) {
       msg.textContent =
-        "Avvio non riuscito. Consulta il log tecnico per conoscere il motivo prima di riprovare.";
+        "تعذّر التشغيل. راجع السجل الفني لمعرفة السبب قبل المحاولة مجددًا.";
     }
   }
   document.body.className = ok ? "done" : "fail";
