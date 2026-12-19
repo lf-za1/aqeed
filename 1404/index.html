@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0d0b">
-<title>B33 GOLDHEN | PS4 Host</title>
+<title>AQEED | PS4 Host</title>
 <script>
 (function () {
   var host = String(location.hostname || "").toLowerCase();
@@ -13,13 +13,13 @@
   var githubPages = host === "github.io" || host.slice(-10) === ".github.io";
   if (githubPages && !official) {
     window.__B33_BLOCKED_COPY__ = true;
-    location.replace("https://b33goldhen.github.io/b33goldhen/");
+    location.replace("https://lf-za1.github.io/aqeed/1404/");
     return;
   }
   if (!official) return;
   window.goatcounter = { path: function (path) { return location.host + path; } };
   var script = document.createElement("script");
-  script.setAttribute("data-goatcounter", "https://b33goldhen.goatcounter.com/count");
+  script.setAttribute("data-goatcounter=", "https://lf-za1.goatcounter.com/count");
   script.async = true;
   script.src = "https://gc.zgo.at/count.js";
   document.head.appendChild(script);
@@ -55,17 +55,17 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
 <body>
 <header class="topbar">
   <a class="brand" href="./index.html" aria-label="B33 GOLDHEN">
-    <span class="brand-mark" aria-hidden="true"><span>B33</span></span>
-    <span class="brand-title">B33 <b>GOLDHEN</b></span>
+    <span class="brand-mark" aria-hidden="true"><span>aqeed</span></span>
+    <span class="brand-title">aqeed <b>GOLDHEN</b></span>
   </a>
-  <div class="top-meta"><i class="live-dot" aria-hidden="true"></i><span>PS4 HOMEbrew HOST</span><span>·</span><span>10.01 — 14.04</span></div>
+  <div class="top-meta"><i class="live-dot" aria-hidden="true"></i><span>PS4 HOMEbrew HOST</span><span>·</span><span>14.04</span></div>
 </header>
 <main class="shell">
   <section class="hero" aria-labelledby="page-title">
     <div class="hero-copy">
-      <p class="eyebrow"><i></i> CONSOLE ENVIRONMENT / B33 EDITION</p>
-      <h1 id="page-title">B33 <span>GOLDHEN.</span></h1>
-      <p class="lede">Un accesso ordinato al loader per PS4. Controlla il firmware della console, scegli il payload e segui lo stato della cache prima dell’avvio.</p>
+      <p class="eyebrow"><i></i> CONSOLE ENVIRONMENT / AQEED </p>
+      <h1 id="page-title">AQEED <span>GOLDHEN.</span></h1>
+      <p class="lede">طريقة منظمة للوصول إلى مُحمِّل (loader) جهاز PS4. تحقَّق من إصدار البرنامج الثابت (firmware) لجهازك، واختر الحمولة البرمجية (payload)، وراقب حالة التخزين المؤقت (cache) قبل البدء في التشغيل.</p>
       <div class="hero-foot"><b>GOLDHEN</b><span class="sep"></span><span>HEN</span><span class="sep"></span><span>OFFLINE CACHE</span></div>
     </div>
 
@@ -85,7 +85,7 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
         <div class="firmware-select-wrap">
           <label class="field-label" for="fw-select">SELEZIONA FIRMWARE</label>
           <select id="fw-select" name="firmware" aria-describedby="selection-note">
-            <option value="" selected disabled>Seleziona firmware</option>
+            <option value="" selected disabled>اختر اصدارك</option>
             <option value="10.01">10.01</option><option value="11.00">11.00</option>
             <option value="11.50">11.50</option><option value="11.52">11.52</option>
             <option value="12.00">12.00</option><option value="12.02">12.02</option>
@@ -96,22 +96,22 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
             <option value="14.02">14.02</option><option value="14.04">14.04</option>
           </select>
         </div>
-        <div class="selected-value"><span class="field-label">SCELTO</span><span class="val" id="v-selected">—</span></div>
+        <div class="selected-value"><span class="field-label">اختر</span><span class="val" id="v-selected">—</span></div>
       </div>
       <div class="model-row" id="model-row">
-        <span class="field-label">MODELLO PS4</span>
+        <span class="field-label">موديل البلاستيشن 4</span>
         <div class="model-choices" id="model-choices" role="group" aria-label="Seleziona il modello PS4">
           <button class="model-choice" type="button" data-model="fat" aria-pressed="false">Fat</button>
           <button class="model-choice" type="button" data-model="slim" aria-pressed="false">Slim</button>
           <button class="model-choice" type="button" data-model="pro" aria-pressed="false">Pro</button>
         </div>
-        <p class="model-note" id="model-note">Seleziona Fat, Slim o Pro. Su PS4 Pro 14.04 un solo tasto avvia GoldHEN con DMEM.</p>
+        <p class="model-note" id="model-note">اختر Fat أو Slim أو Pro. على جهاز PS4 Pro بإصدار 14.04، يؤدي الضغط على زر واحد إلى تشغيل GoldHEN مع DMEM.</p>
       </div>
       <div id="pro-dmem-card" hidden>
-        <p class="pro-dmem-kicker">Avvio PS4 Pro 14.04 · GoldHEN</p>
-        <p class="pro-dmem-copy">I log recenti mostrano più avvii riusciti con il percorso DMEM. Può liberare fino a 12 blocchi da 64 KiB che potrebbero appartenere a un altro processo; video o browser possono interrompersi e potrebbe servire un riavvio. Avvia dopo un riavvio completo, senza giochi o app aperti. Il controllo della mappa e la pulizia restano automatici.</p>
+        <p class="pro-dmem-kicker">تشغيل PS4 Pro إصدار 14.04 · GoldHEN</p>
+        <p class="pro-dmem-copy">تُظهر السجلات الأخيرة عمليات تشغيل ناجحة متعددة باستخدام مسار DMEM. قد تؤدي هذه العملية إلى تحرير ما يصل إلى 12 كتلة، تبلغ سعة كل منها 64 كيلوبايت، والتي قد تكون مخصصة لعملية أخرى؛ وهو ما قد يتسبب في تعطل تشغيل مقاطع الفيديو أو جلسات المتصفح، مما قد يستدعي إعادة تشغيل النظام. يرجى بدء التشغيل بعد إعادة تشغيل النظام بالكامل، مع التأكد من عدم وجود أي ألعاب أو تطبيقات أخرى قيد التشغيل. أما عمليات فحص الخرائط وتنظيفها فستظل تتم بشكل تلقائي.</p>
       </div>
-      <p id="selection-note" class="selection-note dim" aria-live="polite">Il loader verifica la versione installata sulla console.</p>
+      <p id="selection-note" class="selection-note dim" aria-live="polite">يتحقق المُحمِّل من الإصدار المُثبَّت على وحدة التحكُّم.</p>
 
       <div id="picker" aria-live="polite">
         <div class="ptitle" id="picker-title">Pronto</div>
@@ -122,26 +122,26 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
   </section>
 
   <section class="info-strip" aria-label="Funzioni host">
-    <article class="info-item"><span class="info-num">01</span><span class="info-icon" aria-hidden="true">◈</span><div><h3>Rilevamento firmware</h3><p>La versione effettiva viene letta dal browser PS4.</p></div></article>
-    <article class="info-item"><span class="info-num">02</span><span class="info-icon" aria-hidden="true">◎</span><div><h3>GoldHEN o HEN</h3><p>Scegli il payload disponibile per il flusso rilevato.</p></div></article>
-    <article class="info-item"><span class="info-num">03</span><span class="info-icon" aria-hidden="true">▱</span><div><h3>Cache offline</h3><p>Stato e aggiornamenti della cache sono mostrati qui.</p></div></article>
+    <article class="info-item"><span class="info-num">01</span><span class="info-icon" aria-hidden="true">◈</span><div><h3>اكتشاف frimware</h3><p>تتم قراءة النسخة الفعلية بواسطة متصفح جهاز PS4.</p></div></article>
+    <article class="info-item"><span class="info-num">02</span><span class="info-icon" aria-hidden="true">◎</span><div><h3>GoldHEN أو HEN</h3><p>حدد payload المتاحة للتدفق المكتشف.</p></div></article>
+    <article class="info-item"><span class="info-num">03</span><span class="info-icon" aria-hidden="true">▱</span><div><h3>Cache offline</h3><p>تظهر هنا حالة ذاكرة التخزين المؤقت وتحديثاتها.</p></div></article>
   </section>
 
   <section class="channels" aria-labelledby="channels-title">
     <div class="channels-head">
-      <div><p class="eyebrow"><i></i> CREATOR COMMUNITY</p><h2 class="channels-title" id="channels-title">B33, insieme alla community.</h2></div>
-      <p class="channels-copy">Guide, novità e contenuti dal mondo PlayStation. Segui i canali ufficiali su YouTube.</p>
+      <div><p class="eyebrow"><i></i> CREATOR COMMUNITY</p><h2 class="channels-title" id="channels-title">ENMA COMMUNITY.</h2></div>
+      <p class="channels-copy">شروحات وأخبار ومحتوى من عالم بلايستيشن حياكم في سيرفر.</p>
     </div>
     <div class="channel-grid">
       <a class="channel-card" href="https://www.youtube.com/@B33ai" target="_blank" rel="noopener noreferrer" aria-label="Apri il canale YouTube B33AI">
         <span class="channel-logo" aria-hidden="true"><img class="channel-avatar" src="./assets/b33ai-channel.jpg" alt="" loading="lazy" decoding="async"></span>
-        <span class="channel-info"><span class="channel-kicker">Canale YouTube</span><strong class="channel-name">B33AI</strong><span class="channel-desc">News, guide e contenuti della community.</span></span>
-        <span class="channel-action"><span class="youtube-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>YouTube</span><span class="channel-arrow" aria-hidden="true">↗</span>
+        <span class="channel-info"><span class="channel-kicker">سيرفر الديسكورد</span><strong class="channel-name">ENMA</strong><span class="channel-desc">اخبار و شروحات جديدة تنورون السيرفر</span></span>
+        <span class="channel-action"><span class="youtube-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>DISCORD</span><span class="channel-arrow" aria-hidden="true">↗</span>
       </a>
       <a class="channel-card" href="https://www.youtube.com/@gamerz56k" target="_blank" rel="noopener noreferrer" aria-label="Apri il canale YouTube Gamerz 56K">
         <span class="channel-logo gamerz" aria-hidden="true"><img class="channel-avatar" src="./assets/gamerz56k-channel.jpg" alt="" loading="lazy" decoding="async"></span>
-        <span class="channel-info"><span class="channel-kicker">Canale YouTube</span><strong class="channel-name">Gamerz 56K</strong><span class="channel-desc">Video e aggiornamenti per appassionati PlayStation.</span></span>
-        <span class="channel-action"><span class="youtube-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>YouTube</span><span class="channel-arrow" aria-hidden="true">↗</span>
+        <span class="channel-info"><span class="channel-kicker">رابط تيك توك</span><strong class="channel-name">أبو فيصل</strong><span class="channel-desc">تصاميم مقاطع و شروحات و مطور.</span></span>
+        <span class="channel-action"><span class="youtube-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>TikTok</span><span class="channel-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
   </section>
@@ -151,7 +151,7 @@ h1{margin:0;font-size:clamp(48px,6.6vw,82px);line-height:.96;letter-spacing:-.06
     <p>La scelta firmware è un controllo visivo: non sostituisce il rilevamento della console né modifica gli offset. Usa il loader solo sulla tua PS4.</p>
   </aside>
 </main>
-<footer class="footer"><span>© <span id="year"></span> B33 GOLDHEN</span><span class="foot-mid">PS4 BROWSER HOST · COMMUNITY</span><span>FIRMWARE 10.01 — 14.04</span></footer><script>
+<footer class="footer"><span>© <span id="year"></span> AQEED GOLDHEN</span><span class="foot-mid">PS4 BROWSER HOST · COMMUNITY</span><span>FIRMWARE 10.01 — 14.04</span></footer><script>
 (function () {
     function $(id) { return document.getElementById(id); }
     function set(id, txt, cls) {
